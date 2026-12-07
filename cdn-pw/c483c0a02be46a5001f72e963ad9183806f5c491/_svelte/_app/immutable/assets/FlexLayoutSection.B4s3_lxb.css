@@ -1,0 +1,1 @@
+@layer standard-components{.FlexLayoutSection.svelte-35vq88{display:flex;flex-wrap:wrap}}@layer overrides.standard-components{@media (min-width: 1280px){.FlexLayoutSection:is(.sq-custom-app-download-cta,.sq-custom-appointments-app-badge-hero){display:none}}}

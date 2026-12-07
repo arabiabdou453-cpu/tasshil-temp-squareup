@@ -1,0 +1,9 @@
+{
+  "name": "squareup-clone",
+  "version": "1.0.0",
+  "description": "Self-contained local clone of https://squareup.com/us/en",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
